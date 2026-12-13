@@ -1,10 +1,5 @@
 {
-    "theme": {
-        "commit": "fcd8305",
-        "tag": ""
-    },
-    "site": {
-        "commit": "33b2d98",
-        "tag": ""
-    }
+  "theme": {"commit": "3e197bf", "tag": ""},
+  "site": {"commit": "ca48b6c", "tag": ""},
+  "buildscripts": {"commit": "a28761b", "tag": ""}
 }
