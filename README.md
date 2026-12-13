@@ -1,2 +1,2 @@
-My tutoring/freelancer site at https://davidcraddocktutor.com
+My tutoring/freelancer site at [https://davidcraddocktutor.com](https://davidcraddocktutor.com)
 
